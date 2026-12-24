@@ -134,28 +134,28 @@ div.ellipsis {
 <span class="progress">
 <span style="
   background-color: #3572A5; 
-  width: 85.339%;
+  width: 85.243%;
 " class="progress-item"></span><span style="
   background-color: #dea584; 
-  width: 7.194%;
+  width: 7.317%;
 " class="progress-item"></span><span style="
   background-color: #3A4E3A; 
-  width: 3.384%;
+  width: 3.381%;
 " class="progress-item"></span><span style="
   background-color: #f34b7d; 
-  width: 2.700%;
+  width: 2.689%;
 " class="progress-item"></span><span style="
   background-color: #89e051; 
-  width: 0.532%;
+  width: 0.530%;
 " class="progress-item"></span><span style="
   background-color: #00ADD8; 
-  width: 0.327%;
+  width: 0.325%;
 " class="progress-item"></span><span style="
   background-color: #4F3A4F; 
-  width: 0.249%;
+  width: 0.248%;
 " class="progress-item"></span><span style="
   background-color: #DA3434; 
-  width: 0.127%;
+  width: 0.120%;
 " class="progress-item"></span><span style="
   background-color: #384d54; 
   width: 0.052%;
@@ -200,7 +200,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Python</span>
-  <span class="percent">85.34%</span>
+  <span class="percent">85.24%</span>
 </li>
 <li style="animation-delay: 300ms;">
   <svg 
@@ -216,7 +216,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Rust</span>
-  <span class="percent">7.19%</span>
+  <span class="percent">7.32%</span>
 </li>
 <li style="animation-delay: 450ms;">
   <svg 
@@ -248,7 +248,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">C++</span>
-  <span class="percent">2.70%</span>
+  <span class="percent">2.69%</span>
 </li>
 <li style="animation-delay: 750ms;">
   <svg 
@@ -312,7 +312,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">CMake</span>
-  <span class="percent">0.13%</span>
+  <span class="percent">0.12%</span>
 </li>
 <li style="animation-delay: 1350ms;">
   <svg 
